@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080a09" />
+    <meta name="description" content="MX FREE NİTRO GEN — terminal stilinde kurgusal test kodu oluşturucu." />
+    <title>MX FREE NİTRO GEN — Terminal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=terminal-green-red-2" />
+    <script src="code-prefixes.js?v=1" defer></script>
+    <script src="script.js?v=prefix-config-1" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#terminal" aria-label="MX Free Nitro Gen ana sayfa">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-name">MX <b>FREE</b><br /><strong>NİTRO GEN</strong></span>
+      </a>
+      <span class="topbar-code">MX-GEN <i>///</i> TTY-01</span>
+    </header>
+
+    <main id="terminal">
+      <section class="terminal-window" aria-labelledby="generator-heading">
+        <div class="window-bar">
+          <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="window-title">mx-free-nitro-gen <span>—</span> zsh</span>
+          <span class="window-session">SESSION 01</span>
+        </div>
+
+        <div class="terminal-screen">
+          <div class="boot-lines" aria-hidden="true">
+            <p><span class="log-mark">[mx]</span> generator process attached</p>
+            <p><span class="log-mark">[ok]</span> output limit set to <b>2,500</b></p>
+          </div>
+
+          <div class="terminal-heading">
+            <div class="eyebrow"><span class="live-dot"></span> MX FREE NİTRO GEN <span class="eyebrow-divider">/</span> BATCH MODE</div>
+            <h1 id="generator-heading"><span class="prompt">$</span> kod_üret<span class="cursor" aria-hidden="true"></span></h1>
+            <p>Promosyon veya hediye tipinde kurgusal test dizgileri oluştur. Gerçek ürün kodu değildir.</p>
+          </div>
+
+          <div class="terminal-rule"><span>01 / PARAMETRELER</span><span>MAX_OUTPUT=2500</span></div>
+          <div class="batch-controls">
+            <label class="batch-field"><span class="field-prompt"><b>01</b> --type</span><select id="batch-kind"><option value="promo">promo</option><option value="gift">gift</option></select></label>
+            <label class="batch-field quantity-field"><span class="field-prompt"><b>02</b> --count</span><input id="batch-quantity" type="number" min="1" max="2500" step="1" value="100" inputmode="numeric" /></label>
+            <button class="generate-button batch-generate" id="generate-batch" type="button"><span aria-hidden="true">▶</span><span>RUN GENERATOR</span><span class="button-shortcut">↵</span></button>
+          </div>
+
+          <div class="terminal-rule output-rule"><span>02 / STDOUT</span><span id="batch-summary" aria-live="polite">WAITING FOR INPUT</span></div>
+          <div class="batch-result"><span class="output-prompt" aria-hidden="true">&gt;</span><textarea id="batch-output" rows="9" readonly spellcheck="false" aria-label="Oluşturulan kurgusal test kodları" placeholder="Output burada görünecek. En fazla 2.500 satır oluşturabilirsin."></textarea></div>
+          <div class="batch-actions"><button class="batch-action" id="copy-batch" type="button" disabled><span aria-hidden="true">[+]</span> COPY ALL</button><button class="batch-action download-action" id="download-batch" type="button" disabled><span aria-hidden="true">[↓]</span> DOWNLOAD .TXT</button></div>
+        </div>
+      </section>
+      <div class="page-index"><span>MX—01</span><span>LOCAL GENERATOR / FICTIONAL TOKENS</span></div>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
