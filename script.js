@@ -9,11 +9,11 @@
   function resolvePrefix(candidate, fallback) {
     if (typeof candidate !== 'string') return fallback;
     const prefix = candidate.trim();
-    return /^MX-TEST-[A-Z0-9]+(?:-[A-Z0-9]+)*$/i.test(prefix) ? prefix : fallback;
+    return /^MX-TEST-[A-Z0-9]+(?:[-_.][A-Z0-9]+)*[-_.]?$/i.test(prefix) ? prefix : fallback;
   }
 
-  const PROMO_PREFIX = resolvePrefix(config.PROMO_PREFIX, 'MX-TEST-PROMO');
-  const GIFT_PREFIX = resolvePrefix(config.GIFT_PREFIX, 'MX-TEST-GIFT');
+  const PROMO_PREFIX = resolvePrefix(config.PROMO_PREFIX, 'MX-TEST-PROMO-');
+  const GIFT_PREFIX = resolvePrefix(config.GIFT_PREFIX, 'MX-TEST-GIFT-');
   let batchCodes = [];
   let generatedBatchKind = null;
   const toast = document.querySelector('#toast');
@@ -48,7 +48,7 @@
       // Keep every generated test token visibly mixed-case, even in the vanishingly rare single-case outcome.
       if (!/[a-z]/.test(token)) token = lowercase[entropy[start] % lowercase.length] + token.slice(1);
       if (!/[A-Z]/.test(token)) token = token[0] + uppercase[entropy[start + 1] % uppercase.length] + token.slice(2);
-      return `${prefix}-${token}`;
+      return `${prefix}${token}`;
     });
   }
 

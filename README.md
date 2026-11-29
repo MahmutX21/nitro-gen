@@ -13,4 +13,4 @@ Use the relevant skills when planning or implementing a website; combine design,
 
 ## Kod öneklerini değiştirme
 
-Promosyon ve hediye kodlarının başlangıcını `code-prefixes.js` içindeki `PROMO_PREFIX` ve `GIFT_PREFIX` değerlerinden değiştir. Kurgusal kod olduklarını belli etmek için `MX-TEST-` bölümünü koru; örneğin `MX-TEST-PROMO` değerini `MX-TEST-MY-PROMO` yap. Sayfayı yenilediğinde yeni önekler kullanılır.
+Promosyon ve hediye kodlarının başlangıcını `code-prefixes.js` içindeki `PROMO_PREFIX` ve `GIFT_PREFIX` değerlerinden değiştir. İstediğin ayırıcıyı da değerin sonuna ekle: örneğin `MX-TEST-PROMO-` değerini `MX-TEST-MY_PROMO_` yaparsan kodlarda alt çizgi kullanılır. Kurgusal kod işaretçisi olan `MX-TEST-` bölümünü koru. Sayfayı yenilediğinde yeni önek ve ayırıcı kullanılır.
